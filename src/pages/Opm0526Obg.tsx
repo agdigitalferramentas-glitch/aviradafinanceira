@@ -1,4 +1,5 @@
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useMetaPurchase } from "@/hooks/useMetaPurchase";
 import { CheckCircle2, MessageCircle, Calendar, UserCheck, ArrowRight } from "lucide-react";
 import logoFooter from "@/assets/logo-niu.png";
 import heroBg from "@/assets/hero-background-desktop.webp";
@@ -29,6 +30,7 @@ const steps = [
 ];
 
 const Opm0526Obg = () => {
+  useMetaPurchase(897);
   const { ref, isVisible } = useScrollAnimation(0.05);
 
   return (
