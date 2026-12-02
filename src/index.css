@@ -84,7 +84,25 @@
   --input: 88 87% 53% / 0.25;
   --ring: 88 87% 53%;
   --highlight: 88 87% 53%;
+  --coupon-background: 350 75% 98%;
+  --coupon-foreground: 220 30% 12%;
+  --coupon-muted: 215 16% 30%;
+  --coupon-highlight: 350 100% 33%;
   background-color: #1F1F1F;
+}
+
+.opm0526-theme .holiday-coupon {
+  background-color: hsl(var(--coupon-background));
+  color: hsl(var(--coupon-foreground));
+  border-color: hsl(var(--coupon-highlight));
+}
+
+.opm0526-theme .holiday-coupon-code {
+  color: hsl(var(--coupon-highlight));
+}
+
+.opm0526-theme .holiday-coupon-details {
+  color: hsl(var(--coupon-muted));
 }
 
 .opm0526-theme .text-gradient {

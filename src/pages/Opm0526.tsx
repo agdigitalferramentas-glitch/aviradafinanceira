@@ -23,6 +23,7 @@ import { toast } from "@/hooks/use-toast";
 import SocialProofSection from "@/components/landing/SocialProofSection";
 import logo from "@/assets/logo-opm0526.svg";
 import logoFooter from "@/assets/logo-niu.png";
+import { opmCheckoutUrl, opmCouponValidity, opmPromotion } from "@/lib/opmPromotion";
 
 import heroBg from "@/assets/hero-background-desktop.webp";
 import heroBgMobileTablet from "@/assets/hero-background-mobile-tablet.webp";
@@ -343,15 +344,15 @@ const Opm0526 = () => {
               ou R$897 à vista
             </p>
 
-            <CTA text="GARANTIR MINHA VAGA" size="lg" className="relative z-10" href="https://pay.kiwify.com.br/Obco7Sa?coupon=BLACKDANIU" />
-            <div className="mt-6 relative z-10 w-full max-w-md mx-auto flex items-center gap-4 md:gap-5 rounded-2xl border border-primary/30 border-l-4 border-l-primary bg-primary/5 p-5 text-left">
-              <Tag className="w-10 h-10 md:w-12 md:h-12 shrink-0 text-primary" strokeWidth={1.75} />
-              <div>
-                <p className="text-base md:text-lg font-semibold leading-snug text-foreground">
-                  Cupom de desconto <span className="font-extrabold text-primary">BLACKDANIU</span> já aplicado diretamente no checkout!
+            <CTA text="GARANTIR MINHA VAGA" size="lg" className="relative z-10" href={opmCheckoutUrl} />
+            <div className="holiday-coupon mt-6 relative z-10 w-full max-w-xl mx-auto flex items-center gap-4 md:gap-6 rounded-2xl border-l-8 p-5 md:p-7 text-left">
+              <Tag className="w-10 h-10 md:w-12 md:h-12 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+              <div className="min-w-0">
+                <p className="text-base md:text-xl font-bold leading-snug">
+                  Cupom de desconto <span className="holiday-coupon-code font-extrabold">{opmPromotion.coupon}</span> já aplicado diretamente no checkout!
                 </p>
-                <p className="mt-2 text-xs md:text-sm text-foreground/70 leading-snug">
-                  Válido por tempo limitado · Desconto aplicado de forma automática ao finalizar a compra.
+                <p className="holiday-coupon-details mt-3 text-sm md:text-base leading-relaxed">
+                  Válido até {opmCouponValidity} · Desconto aplicado de forma automática ao finalizar a compra.
                 </p>
               </div>
             </div>
