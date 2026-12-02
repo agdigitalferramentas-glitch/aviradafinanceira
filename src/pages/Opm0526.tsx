@@ -24,6 +24,8 @@ import SocialProofSection from "@/components/landing/SocialProofSection";
 import logo from "@/assets/logo-opm0526.svg";
 import logoFooter from "@/assets/logo-niu.png";
 import { opmCheckoutUrl, opmCouponValidity, opmPromotion } from "@/lib/opmPromotion";
+import { appendTrackingParams } from "@/lib/tracking";
+import { useLocation } from "react-router-dom";
 
 import heroBg from "@/assets/hero-background-desktop.webp";
 import heroBgMobileTablet from "@/assets/hero-background-mobile-tablet.webp";
@@ -42,12 +44,14 @@ const CTA = ({
   className?: string;
   href?: string;
 }) => {
+  const { search } = useLocation();
+  const finalHref = appendTrackingParams(href, search);
   const sizeClasses =
     size === "lg" ? "px-6 md:px-10 py-5 text-sm md:text-lg" : "px-6 md:px-8 py-4 text-sm md:text-base";
   const isExternal = /^https?:\/\//.test(href);
   return (
     <a
-      href={href}
+      href={finalHref}
       {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={`group relative flex md:inline-flex w-full md:w-auto items-center justify-center gap-2 md:gap-3 ${sizeClasses} bg-primary text-primary-foreground font-bold uppercase tracking-wide rounded-lg animate-pulse-glow hover:glow-green-intense transition-all duration-300 hover:scale-[1.02] hover:brightness-110 ${className}`}
     >

@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { appendTrackingParams } from "@/lib/tracking";
 
 interface CTAButtonProps {
@@ -14,11 +14,8 @@ const CTAButton = ({ text, href = "#", className = "", size = "default" }: CTABu
     ? "px-6 md:px-10 py-5 text-sm md:text-lg" 
     : "px-6 md:px-8 py-4 text-sm md:text-base";
 
-  // Compute final href with current query params appended (for external checkout links)
-  const [finalHref, setFinalHref] = useState(href);
-  useEffect(() => {
-    setFinalHref(appendTrackingParams(href));
-  }, [href]);
+  const { search } = useLocation();
+  const finalHref = appendTrackingParams(href, search);
 
   // Prevent orphan words by adding non-breaking spaces between last 3 words
   const preventOrphans = (text: string) => {
