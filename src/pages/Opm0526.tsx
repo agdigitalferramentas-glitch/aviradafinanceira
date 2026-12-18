@@ -302,6 +302,7 @@ const Opm0526 = () => {
               </div>
               <div className="h-0.5 bg-gradient-to-r from-white to-transparent" />
               {[
+                ["Encontros gravados com Bruno Musa", "R$ 1.997"],
                 ["Bônus: Empreende Educa", "R$ 997"],
                 ["Bônus: Pílulas de Mercado com Bruno Musa", "R$ 497"],
               ].map(([item, val], i) => (
