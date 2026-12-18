@@ -1,6 +1,6 @@
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useMetaPurchase } from "@/hooks/useMetaPurchase";
-import { CheckCircle2, MessageCircle, Calendar, UserCheck, ArrowRight } from "lucide-react";
+import { CheckCircle2, MessageCircle, PlayCircle, UserCheck, ArrowRight } from "lucide-react";
 import logoFooter from "@/assets/logo-niu.png";
 import heroBg from "@/assets/hero-background-desktop.webp";
 import heroBgMobileTablet from "@/assets/hero-background-mobile-tablet.webp";
@@ -9,17 +9,17 @@ const WHATSAPP_LINK = "https://chat.whatsapp.com/HXUR0U3dFGx0P4KBtV9pk9";
 
 const steps = [
   {
-    icon: MessageCircle,
+    icon: PlayCircle,
     n: "Passo 1",
-    title: "Entre no grupo exclusivo",
-    text: "Este é o ambiente onde tudo acontece: encontros ao vivo, materiais e acesso direto ao Bruno e à turma.",
-    cta: true,
+    title: "Acesse a área de membros",
+    text: "Os encontros gravados e os bônus estão na área de membros da Kiwify. O acesso chega no e-mail da sua compra.",
   },
   {
-    icon: Calendar,
+    icon: MessageCircle,
     n: "Passo 2",
-    title: "Aguarde o calendário",
-    text: "São 6 encontros ao vivo, um a cada 15 dias. Datas e horários serão enviados no grupo.",
+    title: "Entre no grupo exclusivo",
+    text: "Este é o ambiente com avisos, materiais e contato direto com o Bruno e a turma.",
+    cta: true,
   },
   {
     icon: UserCheck,
@@ -68,7 +68,7 @@ const Opm0526Obg = () => {
               está confirmada.
             </h1>
             <p className="text-base md:text-xl text-foreground/80 leading-relaxed max-w-2xl mx-auto">
-              A partir de agora, você tem acompanhamento direto do Bruno Musa pelos próximos 3 meses.
+              Agora você tem acesso aos encontros em que o Bruno lê o mercado brasileiro: câmbio, juros e os eventos que mexem com os preços.
             </p>
           </div>
 
@@ -122,7 +122,7 @@ const Opm0526Obg = () => {
           {/* Signature */}
           <div className="text-center">
             <p className="text-base md:text-lg text-foreground/80 mb-2">
-              Nos vemos no primeiro encontro.
+              Nos vemos lá dentro.
             </p>
             <p className="text-lg md:text-xl font-bold text-gradient">
               Bruno Musa
