@@ -5,6 +5,7 @@ import logoFooter from "@/assets/logo-niu.png";
 import heroBg from "@/assets/hero-background-desktop.webp";
 import heroBgMobileTablet from "@/assets/hero-background-mobile-tablet.webp";
 
+const MEMBERS_LINK = "https://app.niucursos.com.br/signin";
 const WHATSAPP_LINK = "https://chat.whatsapp.com/HXUR0U3dFGx0P4KBtV9pk9";
 
 const steps = [
@@ -12,14 +13,15 @@ const steps = [
     icon: PlayCircle,
     n: "Passo 1",
     title: "Acesse a área de membros",
-    text: "Os encontros gravados e os bônus estão na área de membros da Kiwify. O acesso chega no e-mail da sua compra.",
+    text: "Os encontros gravados e os bônus estão na área de membros. O acesso chega no e-mail da sua compra.",
+    cta: "members",
   },
   {
     icon: MessageCircle,
     n: "Passo 2",
     title: "Entre no grupo exclusivo",
     text: "Este é o ambiente com avisos, materiais e contato direto com o Bruno e a turma.",
-    cta: true,
+    cta: "whatsapp",
   },
   {
     icon: UserCheck,
@@ -102,12 +104,12 @@ const Opm0526Obg = () => {
                         </p>
                         {s.cta && (
                           <a
-                            href={WHATSAPP_LINK}
+                            href={s.cta === "members" ? MEMBERS_LINK : WHATSAPP_LINK}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="group mt-5 inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-bold uppercase tracking-wide rounded-lg text-sm md:text-base animate-pulse-glow hover:glow-green-intense transition-all duration-300 hover:scale-[1.02] hover:brightness-110 w-full md:w-auto"
                           >
-                            <span>Acessar o grupo agora</span>
+                            <span>{s.cta === "members" ? "Acessar a área de membros" : "Acessar o grupo agora"}</span>
                             <ArrowRight className="w-4 h-4 md:w-5 md:h-5 transition-transform group-hover:translate-x-1" />
                           </a>
                         )}
