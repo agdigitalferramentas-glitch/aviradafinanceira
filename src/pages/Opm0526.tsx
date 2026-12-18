@@ -64,18 +64,18 @@ const CTA = ({
 const benefits = [
   {
     icon: Radio,
-    title: "6 encontros ao vivo",
-    text: "Bruno não entrega conteúdo gravado há 5 anos. Ele lê o mercado junto com você, semana a semana, durante os eventos que vão mover o câmbio e juros em 2026.",
+    title: "Encontros gravados",
+    text: "Bruno lê o mercado junto com você, durante os eventos que moveram o câmbio e juros em 2026.",
   },
   {
     icon: Calendar,
     title: "A janela de 2026",
-    text: "Eleições. Copa do Mundo. Câmbio. Juros. Datas reais, com ou sem você dentro. A diferença é estar operando enquanto os eventos acontecem — não assistindo depois que o movimento passou.",
+    text: "Eleições. Copa do Mundo. Câmbio. Juros. Datas reais, com ou sem você dentro. Analisar tudo que ocorreu no ano anterior vai te ajudar a ler e entender o que está por vir em 2027.",
   },
   {
     icon: Users,
-    title: "100 vagas, grupo fechado",
-    text: "Primeira turma. O dado histórico de referência é 2015–2016: quem estava posicionado naquele ciclo mudou de patamar. Quem esperou o mercado se estabilizar entrou depois do movimento.",
+    title: "Contexto histórico",
+    text: "O dado histórico de referência é 2015–2016: quem estava posicionado naquele ciclo mudou de patamar. Quem esperou o mercado se estabilizar entrou depois do movimento.",
   },
   {
     icon: TrendingUp,
@@ -98,16 +98,16 @@ const steps = [
   {
     n: "01",
     title: "Você garante sua vaga",
-    text: "100 vagas. Primeira turma. Sem fila de espera depois que o carrinho fecha.",
+    text: "Sem fila de espera depois que o carrinho fecha.",
   },
   {
     n: "02",
-    title: "Você acompanha Bruno ao vivo, semana a semana",
-    text: "6 encontros durante 3 meses. Bruno lê o que está acontecendo com eleições, Copa, câmbio e juros — e você opera junto enquanto a janela está aberta.",
+    title: "Você acompanha Bruno",
+    text: "Bruno lê o que está acontecendo com eleições, Copa, câmbio e juros — e você opera junto enquanto a janela está aberta.",
   },
   {
     n: "03",
-    title: "Em agosto, você olha para trás",
+    title: "Depois você olha para trás",
     text: "E sabe que estava dentro enquanto o ciclo se movia. O mercado não vai pausar para quem decidiu esperar.",
   },
 ];
@@ -148,11 +148,7 @@ const TimelineItem = ({ step, index }: { step: typeof steps[number]; index: numb
 const faqs = [
   {
     q: "Preciso ter experiência com mercado financeiro para entrar?",
-    a: "Não. O objetivo da Operação Musa é acompanhar a leitura em tempo real — não pressupõe que você já opera. Se você saiu do evento hoje com a tese de 2026 clara e quer saber o que fazer com o dinheiro que tem agora, é para isso que a mentoria existe.",
-  },
-  {
-    q: "E se eu não puder participar ao vivo de todos os encontros?",
-    a: "Os encontros serão gravados. Mas o valor está na leitura em tempo real — Bruno analisa o que está acontecendo naquela semana. Assistir depois é acompanhar a análise, não participar dela.",
+    a: "Não. O objetivo da Operação Musa é acompanhar a leitura em tempo real — não pressupõe que você já opera. Você sai com a tese de 2026 clara e quer saber o que fazer com o dinheiro que tem agora, é para isso que a mentoria existe.",
   },
   {
     q: "Qual é a garantia?",
@@ -216,21 +212,13 @@ const Opm0526 = () => {
           className={`container mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${heroV ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
         >
           <div>
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm text-primary font-semibold mb-6">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              Apenas 100 vagas disponíveis · Até segunda-feira meio-dia
-            </div>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold leading-[1.15] mb-6">
-              100 pessoas vão operar ao lado de Bruno Musa durante os próximos meses.{" "}
-              <span className="text-gradient">As outras vão assistir de fora.</span>
+              Aprenda a operar ao lado de <span className="text-gradient">Bruno Musa</span> nos próximos meses.
             </h1>
             <p className="text-base md:text-lg text-foreground/80 leading-relaxed mb-8">
-              Operação Musa — 3 meses, 6 encontros ao vivo. Bruno Musa lê o mercado junto com você durante eleições, Copa do Mundo e oscilação do câmbio. Quando o ciclo fechar, você vai se arrepender de não ter aproveitado.
+              Os encontros em que o Bruno lê o mercado brasileiro junto com você: câmbio, juros e os eventos que mexem com os preços.
             </p>
             <CTA size="lg" className="w-full !flex md:w-fit" />
-            <p className="mt-4 text-xs text-muted-foreground uppercase tracking-wider text-center md:text-left">
-              Primeira turma · Carrinho fecha em 3 dias
-            </p>
           </div>
           <div className="hidden md:block" />
         </div>
@@ -314,7 +302,7 @@ const Opm0526 = () => {
               </div>
               <div className="h-0.5 bg-gradient-to-r from-white to-transparent" />
               {[
-                ["3 meses, 6 encontros ao vivo com Bruno Musa", "R$ 1.997"],
+                ["Encontros gravados com Bruno Musa", "R$ 1.997"],
                 ["Bônus: Empreende Educa", "R$ 997"],
                 ["Bônus: Pílulas de Mercado com Bruno Musa", "R$ 497"],
               ].map(([item, val], i) => (
@@ -451,11 +439,10 @@ const Opm0526 = () => {
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[400px] h-[400px] rounded-full bg-primary/5 blur-[120px]" />
             <div className="absolute inset-0 rounded-3xl" style={{ background: 'radial-gradient(circle at center, transparent 30%, #181818 90%)' }} />
             <h2 className="relative text-3xl md:text-5xl font-extrabold mb-6 leading-tight">
-              A janela de 2026{" "}
-              <span className="text-gradient">já está aberta.</span>
+              A janela <span className="text-gradient">já está aberta.</span>
             </h2>
             <p className="relative text-base md:text-lg text-foreground/80 max-w-2xl mx-auto mb-10">
-              O mercado vai se mover com eleições, Copa do Mundo e câmbio. Com você dentro ou fora.
+              O mercado vai se mover com eleições, reformas tributárias e câmbio. Você saberá ler o que está acontecendo?
             </p>
             <div className="relative">
               <CTA size="lg" />
